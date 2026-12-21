@@ -1,7 +1,12 @@
 {
   "addons": {
     "garimpo3d@solidshop": {
-      "updates": []
+      "updates": [
+        {
+          "version": "0.1.10",
+          "update_link": "https://github.com/Andre-devel/garimpo-3d-updates/releases/download/v0.1.10/garimpo-3d-0.1.10.xpi"
+        }
+      ]
     }
   }
 }
