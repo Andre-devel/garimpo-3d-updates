@@ -25,6 +25,10 @@
         {
           "version": "0.1.15",
           "update_link": "https://github.com/Andre-devel/garimpo-3d-updates/releases/download/v0.1.15/garimpo-3d-0.1.15.xpi"
+        },
+        {
+          "version": "0.1.16",
+          "update_link": "https://github.com/Andre-devel/garimpo-3d-updates/releases/download/v0.1.16/garimpo-3d-0.1.16.xpi"
         }
       ]
     }
